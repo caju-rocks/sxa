@@ -1,0 +1,45 @@
+{{ $feed := partialCached "site/publications-data.html" . }}
+{{ with $feed.posts }}
+<section id="publicacoes" class="publications section-space" aria-labelledby="publications-title">
+  <div class="container">
+    <div class="publications-heading">
+      <div>
+        <p class="section-label">Publicações</p>
+        <h2 id="publications-title">O Direito, mais perto<br>do seu dia a dia.</h2>
+        <p class="publications-introduction">Reflexões e orientações sobre questões que fazem parte da sua vida.</p>
+      </div>
+      {{ with site.Params.social.instagram }}<a class="text-link publications-profile" href="https://www.instagram.com/{{ . }}/">Acompanhe no Instagram {{ partial "site/arrow.html" $ }}</a>{{ end }}
+    </div>
+    {{ if $feed.preview }}<p class="draft-note publications-preview">Prévia de layout: as artes e os textos abaixo são exemplos, não publicações do escritório.</p>{{ end }}
+    <div class="publications-grid">
+      {{ range . }}
+        {{ $post := . }}
+        {{ $image := .resource }}
+        {{ $src := $image.RelPermalink }}
+        {{ $width := .width | default 1080 }}
+        {{ $height := .height | default 1350 }}
+        {{ $srcset := "" }}
+        {{ if not $feed.preview }}
+          {{ $large := $image.Fit "960x1200 webp q85" }}
+          {{ $small := $image.Fit "480x600 webp q85" }}
+          {{ $src = $large.RelPermalink }}
+          {{ $width = $large.Width }}
+          {{ $height = $large.Height }}
+          {{ $srcset = printf "%s %dw, %s %dw" $small.RelPermalink $small.Width $large.RelPermalink $large.Width }}
+        {{ end }}
+        {{ $type := .media_type | default "image" }}
+        <article class="publication">
+          {{ if not $feed.preview }}<a class="publication-artwork" href="{{ .permalink }}" aria-label="{{ printf "Ver publicação no Instagram: %s" (.title | default .image_alt) }}">{{ else }}<div class="publication-artwork">{{ end }}
+            <img src="{{ $src }}"{{ with $srcset }} srcset="{{ . }}" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 1000px) 44vw, 380px"{{ end }} width="{{ $width }}" height="{{ $height }}" alt="{{ .image_alt }}" loading="lazy" decoding="async">
+            {{ if eq $type "carousel" }}<span class="publication-format">Carrossel</span>{{ else if eq $type "video" }}<span class="publication-format">Vídeo</span>{{ end }}
+          {{ if not $feed.preview }}</a>{{ else }}</div>{{ end }}
+          <time class="publication-date" datetime="{{ .date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .date | time.Format ":date_long" }}</time>
+          {{ with .title }}<h3>{{ if not $feed.preview }}<a href="{{ $post.permalink }}">{{ . }}</a>{{ else }}{{ . }}{{ end }}</h3>{{ end }}
+          {{ with .excerpt }}<p class="publication-excerpt">{{ . }}</p>{{ end }}
+          {{ if not $feed.preview }}<a class="publication-link text-link" href="{{ .permalink }}" aria-label="{{ printf "Ver no Instagram: %s" (.title | default .image_alt) }}">Ver no Instagram</a>{{ end }}
+        </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

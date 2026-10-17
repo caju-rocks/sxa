@@ -1,0 +1,6 @@
+<section id="atuacao" class="practice section-space" aria-labelledby="practice-title">
+  <div class="container">
+    <div class="section-intro"><div><p class="section-label">Áreas de atuação</p><h2 id="practice-title">Atenção ao que<br>importa para você.</h2></div><div><p>{{ .Description }}</p>{{ if .Params.content_pending }}<p class="draft-note">Áreas ilustrativas. Conteúdo sujeito à confirmação pelo escritório.</p>{{ end }}</div></div>
+    <div class="practice-list">{{ range .Params.services }}<details class="practice-item"><summary><h3>{{ .name }}</h3><span class="practice-preview">{{ .summary }}</span><span class="expand-icon" aria-hidden="true"></span></summary><div class="practice-description"><p>{{ .description }}</p><a class="text-link" href="{{ site.Home.RelPermalink }}#contato">Conversar sobre este assunto {{ partial "site/arrow.html" . }}</a></div></details>{{ end }}</div>
+  </div>
+</section>

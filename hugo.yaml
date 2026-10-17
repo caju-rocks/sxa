@@ -1,0 +1,12 @@
+baseURL: https://sofiaximenes.adv.br/
+languageCode: "pt-BR"
+defaultContentLanguage: "pt-br"
+title: "Sofia Ximenes Advocacia"
+
+params:
+  description: "Sofia Ximenes Advocacia, em Fortaleza. Orientação jurídica com escuta, clareza e atenção a cada decisão."
+  contact:
+    email: contato@sofiaximenes.adv.br
+    address: Fortaleza/CE
+  social:
+    instagram: sofiaximenesadv

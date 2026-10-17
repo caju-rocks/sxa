@@ -1,0 +1,29 @@
+# Development-only design samples. These are not actual Instagram publications.
+posts:
+  - id: preview-contracts
+    published_at: "2026-10-12T12:00:00-03:00"
+    image: images/instagram-preview/contratos.svg
+    image_alt: "Arte ilustrativa sobre leitura de contratos: Antes de assinar, entenda o que está combinado."
+    title: Antes de assinar, entenda o que está combinado.
+    excerpt: "Uma leitura cuidadosa começa pelas obrigações de cada parte, pelos prazos e pelas condições de encerramento."
+    media_type: carousel
+    width: 1080
+    height: 1350
+  - id: preview-family
+    published_at: "2026-10-05T12:00:00-03:00"
+    image: images/instagram-preview/familia.svg
+    image_alt: "Arte ilustrativa sobre família e patrimônio: Conversas de hoje. Cuidado com o amanhã."
+    title: Conversas de hoje. Cuidado com o amanhã.
+    excerpt: "Organizar questões familiares e patrimoniais também passa por ouvir, esclarecer dúvidas e alinhar expectativas."
+    media_type: image
+    width: 1080
+    height: 1080
+  - id: preview-consumer
+    published_at: "2026-09-28T12:00:00-03:00"
+    image: images/instagram-preview/consumidor.svg
+    image_alt: "Capa ilustrativa de vídeo: Um problema de consumo. Por onde começar?"
+    title: Um problema de consumo. Por onde começar?
+    excerpt: "Documentos, comprovantes e registros de atendimento ajudam a compreender o que aconteceu."
+    media_type: video
+    width: 1350
+    height: 1080

@@ -1,0 +1,4 @@
+{{ $logo := resources.Get "images/brand/logo.png" }}
+{{ $cropped := $logo.Crop "3543x1150 Center" }}
+{{ $small := $cropped.Resize "600x webp q90" }}
+<img class="brand-logo" src="{{ $small.RelPermalink }}" width="{{ $small.Width }}" height="{{ $small.Height }}" alt="Sofia Ximenes Advocacia">

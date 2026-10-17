@@ -1,0 +1,25 @@
+{{/* Shared by the homepage and navigation so their visibility stays in sync. */}}
+{{ $posts := slice }}
+{{ $preview := false }}
+{{ $entries := site.Data.instagram.posts | default slice }}
+{{ range $entries }}
+  {{ $post := . }}
+  {{ $validURL := findRE `^https://(www\.)?instagram\.com/(p|reel|tv)/[A-Za-z0-9_-]+/?(\?[^\s]*)?$` ($post.permalink | default "") }}
+  {{ if and $post.id $post.published_at $post.image $post.image_alt $validURL }}
+    {{ with resources.Get $post.image }}
+      {{ if in (slice "jpeg" "png" "webp") .MediaType.SubType }}
+        {{ $posts = $posts | append (merge $post (dict "resource" . "date" (time.AsTime $post.published_at))) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ if and (not $posts) hugo.IsDevelopment }}
+  {{ $preview = true }}
+  {{ range site.Data.instagram_preview.posts }}
+    {{ $post := . }}
+    {{ with resources.Get $post.image }}
+      {{ $posts = $posts | append (merge $post (dict "resource" . "date" (time.AsTime $post.published_at))) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return (dict "posts" (first 3 (sort $posts "date" "desc")) "preview" $preview) }}

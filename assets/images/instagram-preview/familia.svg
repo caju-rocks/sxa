@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#e7ebed"/>
+  <path d="M850 0v180c0 145-190 125-190 290s190 140 190 305v305" fill="none" stroke="#c9d0d4" stroke-width="120"/>
+  <g fill="#30363b" font-family="Georgia,serif" font-size="91" letter-spacing="-3"><text x="85" y="300">Conversas</text><text x="85" y="410">de hoje.</text><text x="85" y="585">Cuidado com</text><text x="85" y="695">o amanhã.</text></g>
+  <g fill="#963c18" font-family="Arial,sans-serif" font-size="28"><text x="85" y="940">Sofia Ximenes Advocacia</text><text x="85" y="990" font-size="23">Exemplo de publicação</text></g>
+</svg>

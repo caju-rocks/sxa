@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ if eq .Section "servicos" }}
+  {{ partial "site/practice.html" . }}
+{{ else }}
+  <article class="container interior-page"><a class="text-link" href="{{ site.Home.RelPermalink }}">Voltar ao início</a><h1>{{ .Title }}</h1>{{ if .Params.content_pending }}<p class="draft-note">Texto de apresentação em revisão.</p>{{ end }}<div class="prose">{{ .Content }}</div>{{ range .RegularPages }}<h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2><p>{{ .Summary }}</p>{{ end }}</article>
+{{ end }}
+{{ partial "site/contact.html" . }}
+{{ end }}

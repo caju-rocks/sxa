@@ -1,0 +1,3 @@
+# The future publishing workflow will write post entries here.
+# See README.md for the data contract. An empty feed is hidden in production.
+posts: []

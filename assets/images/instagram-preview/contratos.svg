@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+  <rect width="1080" height="1350" fill="#b84f25"/>
+  <g fill="#fff" font-family="Georgia,serif" font-size="104" letter-spacing="-3">
+    <text x="90" y="350">Antes de</text><text x="90" y="475">assinar,</text><text x="90" y="650">entenda o</text><text x="90" y="775">que está</text><text x="90" y="900">combinado.</text>
+  </g>
+  <path d="M90 1050c145-65 260-65 205-5s-155-20-25-10 240 55 380-30 210-15 340 10" fill="none" stroke="#fff" stroke-width="5"/>
+  <g fill="#fff" font-family="Arial,sans-serif" font-size="28"><text x="90" y="1220">Sofia Ximenes Advocacia</text><text x="90" y="1270" font-size="23">Exemplo de publicação</text></g>
+</svg>

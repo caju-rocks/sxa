@@ -1,0 +1,11 @@
+<footer class="site-footer">
+  <div class="container footer-main">
+    <a class="brand" href="{{ site.Home.RelPermalink }}">{{ partial "site/logo.html" . }}</a>
+    <p>Escuta atenta.<br>Orientação para suas decisões.</p>
+    <nav aria-label="Redes sociais e contato">
+      {{ with site.Params.social.instagram }}<a href="https://www.instagram.com/{{ . }}/" rel="me">Instagram {{ partial "site/arrow.html" . }}</a>{{ end }}
+      <a href="mailto:{{ site.Params.contact.email }}">E-mail {{ partial "site/arrow.html" . }}</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom"><small>© {{ now.Year }} Sofia Ximenes Advocacia</small><small>{{ site.Params.contact.address }}</small><a href="#conteudo">Voltar ao início ↑</a></div>
+</footer>
