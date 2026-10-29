@@ -34,17 +34,19 @@ Netlify publishes `public/` and detects the native contact form at build time. V
 | `content/_index.md` | Homepage headline, introduction, and atendimento steps |
 | `content/about-me/_index.md` | Biography and office introduction |
 | `content/about-me/images/about-me.jpg` | Portrait, automatically resized by Hugo |
-| `content/servicos/_index.md` | Practice-area titles, summaries, and expanded descriptions |
+| `content/servicos/_index.md` | Practice-area section title and introduction |
+| `content/servicos/*.md` | Individual practice-area page, summary, and editorial content |
 | `content/mensagem-enviada.md` | Contact submission confirmation |
+| `content/contato/_index.md` | Dedicated contact page, which reuses the homepage form |
 | `data/instagram.yaml` | Real Instagram publication entries |
 | `data/instagram_preview.yaml` | Development-only publication samples |
 | `assets/css/site.css` | Design tokens, typography, layouts, and responsive styles |
 | `assets/js/site.js` | Mobile navigation enhancement |
 | `assets/images/brand/logo.png` | Source logo, processed for the header, footer, and portrait signature |
 
-The biography and practice areas are **draft editorial content**. Confirm the actual practice areas, biography, and professional registration details before publishing final copy. Set `content_pending: false` in the two section files once approved to remove their visible draft labels; also replace the explanatory draft text.
+The biography and practice areas are **draft editorial content**. Confirm the actual practice areas, biography, and professional registration details before publishing final copy. Set `content_pending: false` in `content/about-me/_index.md` and each relevant `content/servicos/*.md` after review, and revise or remove any explanatory draft copy before publishing.
 
-The mobile navigation remains visible when JavaScript is unavailable. Practice-area expanders use native HTML `details` elements, and the form submits directly to Netlify without JavaScript.
+The mobile navigation remains visible when JavaScript is unavailable. Practice areas link directly to their detail pages. The contact form is available both on the homepage and `/contato/`; service-page links preselect the matching subject using a small JavaScript enhancement. Both forms submit natively to Netlify without JavaScript, and include the same subject choices. Netlify sees both as the same form because they share the `contact` form name.
 
 Source Sans 3 and Source Serif 4 are self-hosted Latin variable fonts. Their SIL Open Font Licenses are included in `static/fonts/`.
 
@@ -74,3 +76,7 @@ posts:
 - Use JPEG, PNG, or WebP artwork. Hugo generates responsive WebP variants with preserved aspect ratios; the website fits the entire artwork into a 4:5 frame without cropping text. For carousels, download the cover; for videos, download a static cover. No embeds, video players, or browser-side API calls are used.
 - Keep image paths relative to `assets/`. Only images referenced by rendered entries are published. The SVG files in `assets/images/instagram-preview/` are reserved for the development samples, which do not link to invented posts.
 - The publishing workflow is intentionally not included yet. The data file and local image convention are its integration contract.
+
+## Áreas de atuação
+
+Each area is a regular Markdown page inside `content/servicos/`. Hugo generates its own page under `/servicos/` (for example `/servicos/direito-civil/`), using `layouts/_default/single.html`. The homepage list reads each page's `title`, `summary`, and `description` from its front matter; the page's Markdown body provides its detailed content. Change the `weight` field to adjust the order in the homepage list. This keeps each area in one source file rather than duplicating list and detail copy. “Direito das Famílias” has its own page with six service topics; “Sucessões” is a separate page whose content is still marked for review. The old `/servicos/familia-e-sucessoes/` path redirects to the family-law page.

@@ -319,53 +319,32 @@ p {
 .practice-item {
   border-bottom: 1px solid var(--line);
 }
-.practice-item summary {
+.practice-item-link {
   display: grid;
-  grid-template-columns: 1fr 1fr 24px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 24px;
   align-items: center;
   gap: 24px;
-  padding: 29px 4px;
-  cursor: pointer;
-  list-style: none;
+  padding: 26px 4px;
 }
-.practice-item summary::-webkit-details-marker {
-  display: none;
+.practice-item h3 {
+  font-size: 27px;
+  transition: color 0.18s;
 }
-.practice-item summary:hover h3 {
+.practice-item-link:hover h3 {
   color: var(--copper);
 }
 .practice-preview {
   font-size: 16px;
   color: var(--muted);
 }
-.expand-icon {
-  width: 24px;
-  height: 24px;
-  position: relative;
+.practice-item-arrow {
+  display: flex;
+  justify-content: center;
   color: var(--copper);
+  transition: transform 0.18s;
 }
-.expand-icon:before,
-.expand-icon:after {
-  content: "";
-  position: absolute;
-  left: 4px;
-  top: 11px;
-  width: 16px;
-  height: 1px;
-  background: currentColor;
-}
-.expand-icon:after {
-  transform: rotate(90deg);
-}
-.practice-item[open] .expand-icon:after {
-  transform: rotate(0);
-}
-.practice-description {
-  padding: 0 56px 30px calc((100% - 72px) / 2 + 24px);
-}
-.practice-description > p {
-  color: var(--muted);
-  font-size: 17px;
+.practice-item-link:hover .practice-item-arrow {
+  transform: translateX(4px);
 }
 .text-link {
   display: inline-flex;
@@ -379,9 +358,6 @@ p {
 }
 .text-link:hover {
   border-color: var(--copper);
-}
-.practice-description .text-link {
-  margin-top: 18px;
 }
 .about {
   background: var(--surface);
@@ -594,7 +570,8 @@ p {
   margin-bottom: 10px;
 }
 .form-field input,
-.form-field textarea {
+.form-field textarea,
+.form-field select {
   display: block;
   width: 100%;
   min-width: 0;
@@ -605,6 +582,10 @@ p {
   padding: 13px 14px;
   font-size: 16px;
   line-height: 1.5;
+}
+.form-field select {
+  min-height: 53px;
+  cursor: pointer;
 }
 .form-field textarea {
   resize: vertical;
@@ -681,6 +662,39 @@ p {
   margin-bottom: 32px;
 }
 .interior-page > .button {
+  margin-top: 32px;
+}
+.service-page {
+  padding-top: 72px;
+}
+.service-back {
+  margin-bottom: 48px;
+}
+.service-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 9%;
+  align-items: start;
+}
+.service-page-header {
+  max-width: 480px;
+}
+.service-page-header h1 {
+  margin-block: 0 24px;
+}
+.service-lead {
+  color: var(--muted);
+  font-size: 21px;
+  line-height: 1.55;
+  max-width: 48ch;
+}
+.service-content {
+  padding-top: 4px;
+}
+.service-content h2 {
+  font-size: clamp(28px, 3.5vw, 28px);
+}
+.service-page-header > .button {
   margin-top: 32px;
 }
 @media (min-width: 1500px) {
@@ -887,25 +901,20 @@ p {
   h2 {
     font-size: 38px;
   }
-  .practice-item summary {
-    grid-template-columns: 1fr 24px;
-    gap: 10px 18px;
-    padding-block: 23px;
-  }
-  .practice-preview {
-    grid-column: 1;
-    grid-row: 2;
-    font-size: 16px;
-  }
-  .expand-icon {
-    grid-column: 2;
-    grid-row: 1 / 3;
-  }
   .practice-item h3 {
     font-size: 25px;
   }
-  .practice-description {
-    padding: 0 38px 26px 0;
+  .practice-item-link {
+    grid-template-columns: minmax(0, 1fr) 24px;
+    gap: 8px 18px;
+    padding-block: 23px;
+  }
+  .practice-item-link h3 {
+    grid-column: 1 / -1;
+  }
+  .practice-item-arrow {
+    grid-column: 2;
+    grid-row: 2;
   }
   .about-grid {
     grid-template-columns: 1fr;
@@ -1003,6 +1012,22 @@ p {
   }
   .interior-page {
     padding-block: 60px 80px;
+  }
+  .service-page {
+    padding-top: 44px;
+  }
+  .service-back {
+    margin-bottom: 36px;
+  }
+  .service-layout {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+  .service-page-header {
+    margin-bottom: 34px;
+  }
+  .service-lead {
+    font-size: 19px;
   }
 }
 @media (max-width: 640px) {
