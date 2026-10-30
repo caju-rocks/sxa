@@ -1,22 +1,20 @@
 ---
-title: Sucessões
-description: Orientação sobre organização patrimonial e questões sucessórias, com atenção às pessoas e aos efeitos de longo prazo.
-summary: Organização patrimonial e decisões sobre o futuro.
+title: Direito das Sucessões
+description: Orientação em inventário, doação em vida e testamento.
+summary: Inventário, doações e planejamento por testamento.
 weight: 25
-content_pending: true
+content_pending: false
 draft: false
 ---
 
-Decisões patrimoniais e sucessórias podem envolver relações importantes e efeitos que se estendem ao longo do tempo. Uma orientação cuidadosa começa por entender as pessoas, as circunstâncias e as prioridades envolvidas.
+## Inventário
 
-## Planejamento patrimonial e sucessório
+Precisa iniciar um inventário ou resolver um processo que está parado há anos? Atuo em todas as etapas do inventário, judicial ou extrajudicial, inclusive na mediação e resolução de conflitos entre herdeiros. Analiso as questões documentais, tributárias e da partilha dos bens para garantir segurança jurídica na transmissão da herança.
 
-Organização patrimonial, planejamento sucessório e questões relacionadas à transmissão de bens podem exigir atenção a diferentes aspectos jurídicos e pessoais.
+## Doação em vida
 
-As possibilidades de encaminhamento dependem da situação concreta, dos documentos disponíveis e dos objetivos das pessoas envolvidas.
+Oriento a realização de doações de imóveis e outros bens, avaliando as consequências jurídicas e tributárias e as possibilidades de preservar sua segurança patrimonial.
 
-## Um atendimento com espaço para compreender
+## Testamento
 
-O primeiro passo é conversar sobre o contexto e as dúvidas. A partir dessa compreensão, podem ser explicadas as alternativas jurídicas e as informações necessárias para avaliar os próximos passos.
-
-O conteúdo desta página é uma apresentação geral e está em revisão pelo escritório. A análise jurídica depende das particularidades de cada caso.
+Quer definir como seus bens serão distribuídos após sua morte? Auxilio na elaboração do testamento, respeitando a lei e sua vontade para garantir mais segurança ao planejamento sucessório.

@@ -5,7 +5,7 @@
 {{ $description := .Description | default site.Params.description }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f4f0e9">
 <link rel="canonical" href="{{ .Permalink }}">
 {{ if .Params.noindex }}<meta name="robots" content="noindex, follow">{{ end }}
 <meta property="og:title" content="{{ $title }}">
@@ -24,6 +24,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 <link rel="preload" href="{{ "fonts/source-sans-3-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{{ "fonts/source-serif-4-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "fonts/manrope-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ "fonts/manrope-latin-ext.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 {{ $css := resources.Get "css/site.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">

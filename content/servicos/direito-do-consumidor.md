@@ -1,22 +1,20 @@
 ---
-title: Direito do consumidor
-description: Orientação em relações de consumo, contratos de serviço e questões com fornecedores.
-summary: Clareza nas relações de consumo.
+title: Direito do Consumidor
+description: Orientação em negativas de tratamentos, contratos comerciais e direitos de passageiros.
+summary: Planos de saúde, relações comerciais e direitos de passageiros.
 weight: 30
-content_pending: true
+content_pending: false
 draft: false
 ---
 
-Compras, contratos e serviços fazem parte do cotidiano. Quando algo não acontece como esperado, organizar as informações e compreender a relação estabelecida ajuda a identificar quais alternativas podem ser consideradas.
+## Plano de saúde negou um tratamento?
 
-## Como organizar a situação
+Analiso a negativa do plano de saúde e as justificativas apresentadas, orientando sobre as medidas cabíveis para buscar o acesso ao tratamento ou procedimento prescrito.
 
-Contratos, comprovantes, mensagens e protocolos de atendimento podem ajudar a registrar o que foi combinado e o que aconteceu. Reunir esses elementos facilita uma análise inicial do contexto.
+## Tem uma empresa e quer evitar problemas contratuais?
 
-Cada relação de consumo tem suas particularidades. Prazos, documentos e circunstâncias podem influenciar os caminhos disponíveis.
+Elaboro e reviso contratos para reduzir riscos, esclarecer obrigações e prevenir conflitos, oferecendo mais segurança jurídica às relações comerciais do seu negócio.
 
-## Avaliação dos próximos passos
+## Seu voo atrasou ou foi cancelado?
 
-O atendimento começa pela compreensão do problema e das tentativas de solução já realizadas. A partir daí, podem ser discutidas as possibilidades de encaminhamento adequadas à situação apresentada.
-
-O conteúdo desta página é uma apresentação geral e está em revisão pelo escritório. A análise jurídica depende das particularidades de cada caso.
+Analiso o ocorrido e os direitos do passageiro, orientando sobre as medidas cabíveis para buscar assistência, reembolso ou eventual indenização, conforme as circunstâncias do caso.
