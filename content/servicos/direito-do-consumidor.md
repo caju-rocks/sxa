@@ -2,6 +2,7 @@
 title: Direito do Consumidor
 description: Orientação em negativas de tratamentos, contratos comerciais e direitos de passageiros.
 summary: Planos de saúde, relações comerciais e direitos de passageiros.
+image: images/practice/consumidor.svg
 weight: 30
 content_pending: false
 draft: false

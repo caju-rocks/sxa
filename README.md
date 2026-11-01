@@ -43,6 +43,7 @@ Netlify publishes `public/` and detects the native contact form at build time. V
 | `assets/css/site.css` | Design tokens, typography, layouts, and responsive styles |
 | `assets/js/site.js` | Mobile navigation enhancement |
 | `assets/images/brand/logo.png` | Source logo, processed for the header, footer, and portrait signature |
+| `assets/images/practice/*.svg` | Local editorial illustrations for the clickable homepage practice-area links |
 
 The biography and practice areas are **draft editorial content**. Confirm the actual practice areas, biography, and professional registration details before publishing final copy. Set `content_pending: false` in `content/about-me/_index.md` and each relevant `content/servicos/*.md` after review, and revise or remove any explanatory draft copy before publishing.
 
@@ -79,4 +80,4 @@ posts:
 
 ## Áreas de atuação
 
-Each area is a regular Markdown page inside `content/servicos/`. Hugo generates its own page under `/servicos/` (for example `/servicos/contratos/`), using `layouts/_default/single.html`. The homepage list reads each page's `title`, `summary`, and `description` from its front matter; the page's Markdown body provides its detailed content. Change the `weight` field to adjust the order in the homepage list. This keeps each area in one source file rather than duplicating list and detail copy. “Direito das Famílias” has its own page with six service topics; “Direito das Sucessões”, “Direito Contratual”, and “Direito Imobiliário” are separate areas. The old `/servicos/familia-e-sucessoes/` path redirects to the family-law page.
+Each area is a regular Markdown page inside `content/servicos/`. Hugo generates its own page under `/servicos/` (for example `/servicos/contratos/`), using `layouts/_default/single.html`. The homepage list reads each page's `title`, `summary`, `description`, and `image` from its front matter; the page's Markdown body provides its detailed content. Practice illustrations are decorative SVGs at `assets/images/practice/`. Change the `weight` field to adjust the order in the homepage list. This keeps each area in one source file rather than duplicating list and detail copy. “Direito das Famílias” has its own page with six service topics; “Direito das Sucessões”, “Direito Contratual”, and “Direito Imobiliário” are separate areas. The old `/servicos/familia-e-sucessoes/` path redirects to the family-law page.

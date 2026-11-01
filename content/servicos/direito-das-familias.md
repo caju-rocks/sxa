@@ -2,6 +2,7 @@
 title: Direito das Famílias
 description: Orientação cuidadosa em decisões que envolvem relações familiares, direitos e responsabilidades.
 summary: Apoio em divórcio, filiação, alimentos, guarda e convivência.
+image: images/practice/familias.svg
 weight: 20
 content_pending: false
 draft: false

@@ -2,6 +2,7 @@
 title: Direito Imobiliário
 description: Orientação jurídica na compra e regularização de imóveis.
 summary: Mais segurança para comprar ou regularizar um imóvel.
+image: images/practice/imobiliario.svg
 weight: 50
 content_pending: false
 draft: false
