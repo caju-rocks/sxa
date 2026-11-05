@@ -2,7 +2,6 @@
 title: Direito das Sucessões
 description: Orientação em inventário, doação em vida e testamento.
 summary: Inventário, doações e planejamento por testamento.
-image: images/practice/sucessoes.svg
 weight: 25
 content_pending: false
 draft: false

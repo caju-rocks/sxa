@@ -19,23 +19,10 @@
       </div>
     </div>
     <div class="practice-list">
-      {{ range .RegularPages.ByWeight }} {{ $page := . }} {{ $image :=
-      resources.Get $page.Params.image }}
+      {{ range .RegularPages.ByWeight }}
       <article class="practice-item">
         <a class="practice-item-link" href="{{ .RelPermalink }}"
-          >{{ with $image }}
-          <figure class="practice-visual" aria-hidden="true">
-            <img
-              src="{{ .RelPermalink }}"
-              width="720"
-              height="360"
-              alt=""
-              loading="lazy"
-              decoding="async"
-            />
-          </figure>
-          {{ end }}
-          <h3>{{ .Title }}</h3>
+          ><h3>{{ .Title }}</h3>
           <p class="practice-preview">{{ .Params.summary }}</p>
           <span class="practice-item-arrow" aria-hidden="true"
             >{{ partial "site/arrow.html" . }}</span

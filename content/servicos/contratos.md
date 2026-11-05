@@ -2,7 +2,6 @@
 title: Direito Contratual
 description: Orientação na elaboração, revisão e negociação de contratos.
 summary: Contratos mais claros, seguros e alinhados aos seus interesses.
-image: images/practice/contratual.svg
 weight: 40
 content_pending: false
 draft: false
