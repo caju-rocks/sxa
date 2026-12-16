@@ -29,3 +29,16 @@ if (toggle && navigation) {
     .matchMedia("(min-width: 1001px)")
     .addEventListener("change", closeMenu);
 }
+
+const subjectField = document.querySelector("#assunto");
+const requestedSubject = new URLSearchParams(window.location.search).get(
+  "assunto",
+);
+
+if (
+  subjectField &&
+  requestedSubject &&
+  [...subjectField.options].some((option) => option.value === requestedSubject)
+) {
+  subjectField.value = requestedSubject;
+}

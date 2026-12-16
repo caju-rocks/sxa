@@ -1,3 +1,19 @@
 {{ define "main" }}
+{{ if eq .Section "servicos" }}
+<article class="container interior-page service-page">
+  <a class="text-link service-back" href="{{ site.Home.RelPermalink }}#atuacao">Volte para áreas de atuação</a>
+  {{ $contact := site.GetPage "/contato" }}
+  <div class="service-layout">
+    <header class="service-page-header">
+      <h1>{{ .Title }}</h1>
+      <p class="service-lead">{{ .Params.description }}</p>
+      {{ if .Params.content_pending }}<p class="draft-note">Conteúdo em revisão pelo escritório.</p>{{ end }}
+      <a class="button button-primary" href="{{ $contact.RelPermalink }}?assunto={{ .File.ContentBaseName }}">Converse sobre {{ .Title | lower }} {{ partial "site/arrow.html" . }}</a>
+    </header>
+    <div class="prose service-content">{{ .Content }}</div>
+  </div>
+</article>
+{{ else }}
 <article class="container interior-page"><p class="section-label">Sofia Ximenes Advocacia</p><h1>{{ .Title }}</h1><div class="prose">{{ .Content }}</div><a class="button button-primary" href="{{ site.Home.RelPermalink }}">Voltar ao início {{ partial "site/arrow.html" . }}</a></article>
+{{ end }}
 {{ end }}

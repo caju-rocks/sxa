@@ -8,7 +8,7 @@
       <a href="{{ site.Home.RelPermalink }}#atendimento">Como trabalhamos</a>
       {{ $publications := partialCached "site/publications-data.html" . }}
       {{ if $publications.posts }}<a href="{{ site.Home.RelPermalink }}#publicacoes">Publicações</a>{{ end }}
-      <a class="nav-contact" href="{{ site.Home.RelPermalink }}#contato">Entre em contato {{ partial "site/arrow.html" . }}</a>
+      {{ with site.GetPage "/contato" }}<a class="nav-contact" href="{{ .RelPermalink }}">Entre em contato {{ partial "site/arrow.html" $ }}</a>{{ end }}
     </nav>
   </div>
 </header>
