@@ -1,3 +1,23 @@
-# The future publishing workflow will write post entries here.
-# See README.md for the data contract. An empty feed is hidden in production.
-posts: []
+# Updated by the Instagram sync workflow.
+posts:
+  -   id: "17959800354315460"
+      published_at: "2026-12-14T19:54:36.000Z"
+      permalink: "https://www.instagram.com/p/Dg8QHc6R2dK/"
+      image: "images/instagram/17959800354315460.jpg"
+      image_alt: "Última semana antes do início do recesso forense 🤍"
+      excerpt: "Última semana antes do início do recesso forense 🤍"
+      media_type: "image"
+  -   id: "18112490999248647"
+      published_at: "2026-12-10T20:22:04.000Z"
+      permalink: "https://www.instagram.com/reel/Dgx_8N7xZax/"
+      image: "images/instagram/18112490999248647.jpg"
+      image_alt: "Vai comprar um apartamento? Antes de assinar o contrato ou pagar o sinal, existem alguns cuidados que podem evitar grandes prejuízos financeiros e jurídicos. Um imóvel aparentemente perfeito pode esconder dívidas, irregularidades documentais e outros problemas que comprometem a segurança da negociação. Neste vídeo, compartilho 5 cuidados jurídicos essenciais para quem pretende comprar um imóvel: 1. Analisar a matrícula do imóvel; 2. Investigar a situação jurídica do vendedor; 3. Verificar a existência de dívidas; 4. Conferir a regularidade do imóvel; 5. Analisar cuidadosamente o contrato de compra e venda. E lembre-se: receber as chaves e pagar pelo imóvel não significa, necessariamente, que você já seja o proprietário. Comprar um imóvel é uma das decisões financeiras mais importantes da vida. A segurança jurídica também precisa fazer parte desse investimento. Compartilhe com alguém que está planejando realizar o sonho da casa própria. Sofia Ximenes | Advogada Cível em Fortaleza #DireitoImobiliário #CompraDeImóvel #SegurançaJurídica #fortaleza #casaprópria"
+      excerpt: "Vai comprar um apartamento? Antes de assinar o contrato ou pagar o sinal, existem alguns cuidados que podem evitar grandes prejuízos financeiros e jurídicos. Um imóvel aparentemente perfeito pode esconder dívidas, irregularidades documentai"
+      media_type: "video"
+  -   id: "18120028040025289"
+      published_at: "2026-12-03T19:42:37.000Z"
+      permalink: "https://www.instagram.com/reel/Dgf5dYjRo3Z/"
+      image: "images/instagram/18120028040025289.jpg"
+      image_alt: "Criminosos estão se passando por advogados e servidores do Poder Judiciário, utilizando informações de processos reais para solicitar pagamentos via Pix sob o pretexto de liberar valores judiciais. Ao identificar a fraude, a vítima deve comunicar imediatamente o banco e solicitar o acionamento do Mecanismo Especial de Devolução (MED). Mas e quando o MED não funciona, o que fazer? A negativa de devolução dos valores não significa que a vítima perdeu definitivamente o direito de recuperá-los. As instituições financeiras têm o dever de adotar mecanismos de segurança capazes de identificar movimentações suspeitas e prevenir fraudes. Cada caso deve ser analisado individualmente, considerando as provas e a atuação das instituições financeiras."
+      excerpt: "Criminosos estão se passando por advogados e servidores do Poder Judiciário, utilizando informações de processos reais para solicitar pagamentos via Pix sob o pretexto de liberar valores judiciais. Ao identificar a fraude, a vítima deve com"
+      media_type: "video"
