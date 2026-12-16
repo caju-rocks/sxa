@@ -54,9 +54,18 @@ The source license notice accompanying the migrated logo is preserved in `assets
 
 ## Publicações
 
-The homepage shows the three newest valid Instagram entries between “Como trabalhamos” and contact. Both the section and its navigation link are hidden in production when there are no valid entries. `hugo server` shows clearly labeled design samples when the real feed is empty; these examples are never included in a normal production build. To build the sample preview as static files, use `hugo --environment development`.
+The homepage shows the three newest valid Instagram entries between “Como
+trabalhamos” and contact. Both the section and its navigation link are hidden
+in production when there are no valid entries. `hugo server` shows clearly
+labeled design samples when the real feed is empty; these examples are never
+included in a normal production build. To build the sample preview as static
+files, use `hugo --environment development`.
 
-The future GitHub Actions workflow should download images into `assets/images/instagram/` and write `data/instagram.yaml` in this format:
+The GitHub Actions workflow in `.github/workflows/sync-instagram-posts.yml`
+downloads recent post artwork into `assets/images/instagram/` and writes
+`data/instagram.yaml`. It runs daily and can also be started manually from the
+Actions tab. A changed feed is committed to the branch on which the workflow
+runs; pushes to the default branch trigger the connected Netlify build.
 
 ```yaml
 posts:
@@ -70,12 +79,29 @@ posts:
     media_type: "carousel"
 ```
 
-- **Required:** `id`, `published_at` (a valid ISO 8601 date or datetime), `permalink`, `image`, and `image_alt`.
-- **Optional:** `title`, `excerpt`, and `media_type` (`image`, `carousel`, or `video`; defaults to `image`). Omit titles or summaries that have not been prepared; the layout supports artwork and date alone.
-- Permalinks must be HTTPS Instagram post, reel, or legacy video URLs (`/p/`, `/reel/`, `/tv/`). Missing required fields, unsupported URLs or image formats, and missing local images are skipped before sorting and selecting the latest three entries.
-- Use JPEG, PNG, or WebP artwork. Hugo generates responsive WebP variants with preserved aspect ratios; the website fits the entire artwork into a 4:5 frame without cropping text. For carousels, download the cover; for videos, download a static cover. No embeds, video players, or browser-side API calls are used.
-- Keep image paths relative to `assets/`. Only images referenced by rendered entries are published. The SVG files in `assets/images/instagram-preview/` are reserved for the development samples, which do not link to invented posts.
-- The publishing workflow is intentionally not included yet. The data file and local image convention are its integration contract.
+- **Required:** `id`, `published_at` (a valid ISO 8601 date or datetime),
+`permalink`, `image`, and `image_alt`.
+- **Optional:** `title`, `excerpt`, and `media_type` (`image`, `carousel`, or
+`video`; defaults to `image`). Omit titles or summaries that have not been
+prepared; the layout supports artwork and date alone.
+- Permalinks must be HTTPS Instagram post, reel, or legacy video URLs (`/p/`,
+`/reel/`, `/tv/`). Missing required fields, unsupported URLs or image formats,
+and missing local images are skipped before sorting and selecting the latest
+three entries.
+- Use JPEG, PNG, or WebP artwork. Hugo generates responsive WebP variants with
+preserved aspect ratios; the website fits the entire artwork into a 4:5 frame
+without cropping text. For carousels, download the cover; for videos, download
+a static cover. No embeds, video players, or browser-side API calls are used.
+- Keep image paths relative to `assets/`. Only images referenced by rendered
+entries are published. The SVG files in `assets/images/instagram-preview/` are
+reserved for the development samples, which do not link to invented posts.
+- Configure the repository Actions variable `INSTAGRAM_USER_ID` and secret
+  `INSTAGRAM_ACCESS_TOKEN`. Optionally set `INSTAGRAM_API_VERSION` (defaults to
+  `v22.0`). The app ID and app secret are not needed for media reads with an
+  already-issued Instagram user access token; they must not be placed in the
+  workflow or logs.
+- The daily schedule runs from the default branch after this workflow is merged.
+  Manual runs can be started from another branch for testing.
 
 ## Áreas de atuação
 
