@@ -293,19 +293,12 @@ p {
   padding-block: 40px;
 }
 .intro-band > .container {
-  display: grid;
-  grid-template-columns: 1.12fr 1fr;
-  gap: 7.5%;
+  display: flex;
+  justify-content: center;
   align-items: center;
 }
-.intro-band p:first-child {
-  font: 500 25px/1.35 var(--display);
-  letter-spacing: -0.02em;
-}
-.intro-band p:last-child {
-  color: var(--muted);
-  font-size: 17px;
-  max-width: 46ch;
+.intro-band .brand-logo {
+  width: min(100%, 300px);
 }
 .section-label {
   color: var(--copper-dark);
@@ -319,6 +312,9 @@ p {
   gap: 7.5%;
   align-items: end;
   margin-bottom: 50px;
+}
+.practice-heading {
+  margin-bottom: 42px;
 }
 .section-intro > p,
 .section-intro > div > p:not(.section-label) {
@@ -335,18 +331,11 @@ p {
 }
 .practice-list {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 18px;
 }
 .practice-item {
-  grid-column: span 2;
   min-width: 0;
-}
-.practice-item:nth-child(4) {
-  grid-column: 2 / span 2;
-}
-.practice-item:nth-child(5) {
-  grid-column: 4 / span 2;
 }
 .practice-item-link {
   display: grid;
@@ -784,18 +773,7 @@ p {
 }
 @media (max-width: 1000px) {
   .practice-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .practice-item,
-  .practice-item:nth-child(4),
-  .practice-item:nth-child(5) {
-    grid-column: auto;
-    width: auto;
-  }
-  .practice-item:last-child {
-    grid-column: 1 / -1;
-    width: calc(50% - 9px);
-    justify-self: center;
+    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 1000px) {
@@ -944,19 +922,6 @@ p {
   .intro-band {
     padding-block: 32px;
   }
-  .intro-band > .container {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-  .intro-band p:first-child {
-    font-size: 25px;
-  }
-  .intro-band p:last-child {
-    font-size: 17px;
-  }
-  .desktop-break {
-    display: none;
-  }
   .section-space {
     padding-block: 64px;
   }
@@ -975,15 +940,7 @@ p {
     font-size: 25px;
   }
   .practice-list {
-    grid-template-columns: 1fr;
     gap: 14px;
-  }
-  .practice-item,
-  .practice-item:nth-child(4),
-  .practice-item:nth-child(5),
-  .practice-item:last-child {
-    grid-column: auto;
-    width: auto;
   }
   .practice-item-link {
     min-height: 170px;

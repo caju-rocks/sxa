@@ -4,19 +4,8 @@
   aria-labelledby="practice-title"
 >
   <div class="container">
-    <div class="section-intro">
-      <div>
-        <p class="section-label">Áreas de atuação</p>
-        <h2 id="practice-title">Atenção ao que<br />importa para você.</h2>
-      </div>
-      <div>
-        <p>{{ .Description }}</p>
-        {{ if .Params.content_pending }}
-        <p class="draft-note">
-          Áreas ilustrativas. Conteúdo sujeito à confirmação pelo escritório.
-        </p>
-        {{ end }}
-      </div>
+    <div class="practice-heading">
+      <h2 class="practice-title" id="practice-title">Áreas de atuação</h2>
     </div>
     <div class="practice-list">
       {{ range .RegularPages.ByWeight }}

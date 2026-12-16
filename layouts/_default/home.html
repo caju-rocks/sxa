@@ -12,7 +12,7 @@
       {{ $small := .Fill "480x632 Center webp q85" }}
       <img src="{{ $image.RelPermalink }}" srcset="{{ $small.RelPermalink }} 480w, {{ $image.RelPermalink }} 730w" sizes="(max-width: 760px) calc(100vw - 48px), 44vw" width="730" height="960" alt="Sofia Ximenes" fetchpriority="high">
       {{ end }}{{ end }}
-      <figcaption><span>Sofia Ximenes - OAB: </span></figcaption>
+      {{ with site.Params.contact.oab }}<figcaption>Sofia Ximenes — OAB: {{ . }}</figcaption>{{ end }}
       {{ $logo := resources.Get "images/brand/logo.png" }}
       {{ $signature := ($logo.Crop "3543x1150 Center").Crop "3543x430 Top" }}
       {{ $signature = $signature.Resize "1000x webp q90" }}
@@ -20,7 +20,7 @@
     </figure>
   </div>
 </section>
-<div class="intro-band"><div class="container"><p>O Direito começa com a compreensão<br class="desktop-break"> de cada história.</p><p>Para orientar uma decisão, é preciso primeiro entender o que está em jogo. Nosso ponto de partida é ouvir você.</p></div></div>
+<div class="intro-band"><div class="container">{{ partial "site/logo.html" . }}</div></div>
 {{ with site.GetPage "/servicos" }}{{ partial "site/practice.html" . }}{{ end }}
 {{ with site.GetPage "/about-me" }}
 <section id="escritorio" class="about section-space" aria-labelledby="about-title">
