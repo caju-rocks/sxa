@@ -548,18 +548,6 @@ p {
   object-fit: contain;
   border-radius: inherit;
 }
-.publication-format {
-  position: absolute;
-  right: 12px;
-  top: 12px;
-  padding: 4px 10px;
-  background: var(--white);
-  color: var(--ink);
-  border: 1px solid var(--line);
-  border-radius: 3px;
-  font-size: 13px;
-  line-height: 1.5;
-}
 .publication-date {
   display: block;
   color: var(--muted);
@@ -579,6 +567,10 @@ p {
   color: var(--muted);
   font-size: 17px;
   line-height: 1.6;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
 }
 .publication-link {
   margin-top: 20px;
