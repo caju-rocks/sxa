@@ -114,7 +114,7 @@ h1 {
   letter-spacing: -0.045em;
 }
 h2 {
-  font-size: clamp(35px, 3.5vw, 50px);
+  font-size: clamp(35px, 3.5vw, 42px);
   line-height: 1.15;
   letter-spacing: -0.03em;
 }
@@ -131,7 +131,7 @@ p {
   margin-inline: auto;
 }
 .section-space {
-  padding-block: 112px;
+  padding-block: 60px;
 }
 .skip-link {
   position: fixed;
@@ -188,18 +188,14 @@ p {
   display: none;
 }
 .hero {
+  background: var(--ivory);
   padding-top: 54px;
   padding-bottom: 70px;
-  overflow: hidden;
-}
-.hero-grid {
-  display: grid;
-  grid-template-columns: 1.12fr 1fr;
-  gap: 7.5%;
-  align-items: center;
 }
 .hero-copy {
+  width: 100%;
   padding-bottom: 12px;
+  text-align: center;
 }
 .location {
   font-size: 15px;
@@ -216,13 +212,17 @@ p {
   border-radius: 50%;
 }
 .hero h1 {
-  max-width: 13ch;
+  max-width: none;
+}
+.hero h1 span {
+  display: block;
 }
 .hero-description {
   font-size: 20px;
   line-height: 1.6;
   color: var(--muted);
-  max-width: 35ch;
+  max-width: none;
+  text-align: center;
   margin-top: 26px;
 }
 .button {
@@ -262,44 +262,6 @@ p {
 .hero-secondary:hover {
   color: var(--copper-dark);
 }
-.hero-portrait {
-  position: relative;
-  margin: 0 0 25px;
-}
-.hero-portrait > img:first-child {
-  width: 100%;
-  aspect-ratio: 730/900;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 150px 3px 3px 3px;
-}
-.hero-portrait figcaption {
-  display: flex;
-  justify-content: space-between;
-  font-size: 14px;
-  color: var(--muted);
-  padding-top: 16px;
-}
-.hero-portrait .portrait-signature {
-  position: absolute;
-  max-width: none;
-  width: 128%;
-  left: -21%;
-  bottom: 58px;
-  pointer-events: none;
-}
-.intro-band {
-  background: var(--surface);
-  padding-block: 40px;
-}
-.intro-band > .container {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.intro-band .brand-logo {
-  width: min(100%, 300px);
-}
 .section-label {
   color: var(--copper-dark);
   font-size: 16px;
@@ -314,7 +276,10 @@ p {
   margin-bottom: 50px;
 }
 .practice-heading {
-  margin-bottom: 42px;
+  margin-bottom: 80px;
+}
+.practice {
+  background: var(--surface);
 }
 .section-intro > p,
 .section-intro > div > p:not(.section-label) {
@@ -332,70 +297,42 @@ p {
 .practice-list {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 18px;
+  gap: 28px;
 }
 .practice-item {
   min-width: 0;
 }
 .practice-item-link {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 24px;
-  grid-template-rows: auto 1fr auto;
-  align-items: start;
-  gap: 14px 16px;
+  display: flex;
   height: 100%;
-  min-height: 202px;
+  min-height: 110px;
+  align-items: center;
+  justify-content: center;
   padding: 24px;
-  background: var(--white);
-  border: 1px solid var(--line);
+  background: var(--copper);
+  border: 1px solid var(--copper-dark);
   border-radius: 3px;
+  text-align: center;
   transition:
-    border-color 0.18s,
-    transform 0.18s;
-}
-.practice-item-link h3,
-.practice-preview {
-  grid-column: 1 / -1;
+    background-color 0.18s,
+    border-color 0.18s;
 }
 .practice-item h3 {
-  font-size: 27px;
+  max-width: 16ch;
+  font-size: clamp(19px, 1.8vw, 23px);
+  line-height: 1.35;
+  min-height: 2.7em;
+  color: var(--white);
   transition: color 0.18s;
-}
-.practice-item-arrow {
-  grid-column: 2;
-  grid-row: 3;
-  display: flex;
-  justify-content: center;
-  align-self: end;
-  color: var(--copper);
-  transition: transform 0.18s;
 }
 @media (hover: hover) and (pointer: fine) {
   .practice-item-link:hover {
-    border-color: var(--copper);
+    background: var(--copper-dark);
+    border-color: var(--copper-dark);
   }
-  .practice-item-link:hover h3 {
-    color: var(--copper-dark);
-  }
-}
-.practice-item-link:focus-visible h3 {
-  color: var(--copper-dark);
 }
 .practice-item-link:focus-visible {
-  border-color: var(--copper);
-}
-@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .practice-item-link:hover {
-    transform: scale(1.015);
-  }
-  .practice-item-link:hover .practice-item-arrow {
-    transform: translateX(3px);
-  }
-}
-.practice-preview {
-  grid-row: 2;
-  font-size: 16px;
-  color: var(--muted);
+  border-color: var(--white);
 }
 .text-link {
   display: inline-flex;
@@ -411,22 +348,43 @@ p {
   border-color: var(--copper-dark);
 }
 .about {
-  background: var(--surface);
+  background: var(--ivory);
 }
 .about-grid {
   display: grid;
   grid-template-columns: 1.12fr 1fr;
-  gap: 7.5%;
+  grid-template-rows: auto auto;
+  align-items: start;
+  gap: 42px 7.5%;
 }
 .about-heading h2 {
   max-width: 14ch;
+  margin-bottom: 24px;
 }
-.about-logo {
-  width: min(280px, 100%);
-  margin-top: 48px;
+.about-heading {
+  display: flex;
+  flex-direction: column;
+  align-self: stretch;
+}
+.about-portrait {
+  width: min(100%, 420px);
+  justify-self: center;
+  margin: 0;
+}
+.about-portrait img {
+  width: 100%;
+  height: auto;
+  border-radius: 150px 3px 3px 3px;
 }
 .about-copy {
-  padding-top: 34px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 0;
+}
+.about-copy .prose {
+  max-width: none;
 }
 .about-copy > .draft-note {
   margin-top: 0;
@@ -451,10 +409,24 @@ p {
   text-underline-offset: 4px;
 }
 .about-copy .text-link {
+  align-self: flex-start;
   margin-top: 32px;
 }
 .process .section-intro {
   margin-bottom: 54px;
+}
+.process {
+  background: var(--surface);
+}
+.process .section-intro {
+  display: block;
+}
+.process .section-intro h2 {
+  margin-bottom: 24px;
+}
+.process .section-intro > div > p:not(.section-label) {
+  width: 100%;
+  max-width: none;
 }
 .process-list {
   display: grid;
@@ -487,6 +459,7 @@ p {
   color: var(--muted);
 }
 .publications {
+  background: var(--ivory);
   padding-top: 0;
 }
 .publications > .container {
@@ -744,9 +717,6 @@ p {
   .hero {
     padding-block: 70px 85px;
   }
-  .hero-portrait > img:first-child {
-    max-height: 625px;
-  }
 }
 @media (max-width: 1100px) {
   .site-nav {
@@ -767,13 +737,18 @@ p {
   .footer-main {
     gap: 32px;
   }
-  .hero-grid {
-    gap: 6%;
-  }
 }
 @media (max-width: 1000px) {
   .practice-list {
     grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .practice-item-link {
+    padding-block: 20px;
+  }
+  .practice-item h3 {
+    max-width: none;
+    min-height: 0;
   }
 }
 @media (max-width: 1000px) {
@@ -824,22 +799,13 @@ p {
     padding: 10px 0;
   }
   .section-space {
-    padding-block: 85px;
+    padding-block: 60px;
   }
   .hero h1 {
     font-size: clamp(44px, 5.8vw, 64px);
   }
   .hero-description {
     font-size: 18px;
-  }
-  .hero-portrait > img:first-child {
-    aspect-ratio: 730/1000;
-  }
-  .hero-portrait .portrait-signature {
-    bottom: 65px;
-  }
-  .practice-item h3 {
-    font-size: 25px;
   }
   .contact-grid {
     gap: 7%;
@@ -877,53 +843,28 @@ p {
   .hero {
     padding-block: 42px 46px;
   }
-  .hero-grid {
-    grid-template-columns: 1fr;
-    gap: 40px;
-  }
   .hero-copy {
     padding: 0;
   }
   .hero h1 {
     font-size: clamp(48px, 9vw, 68px);
-    max-width: 12ch;
   }
   .location {
     margin-bottom: 25px;
   }
   .hero-description {
     font-size: 19px;
-    max-width: 40ch;
     margin-top: 22px;
   }
   .hero .button {
     margin-top: 26px;
+    width: 100%;
   }
   .hero-secondary {
     margin-top: 20px;
   }
-  .hero-portrait {
-    width: 90%;
-    margin: 0 0 0 auto;
-  }
-  .hero-portrait > img:first-child {
-    aspect-ratio: 1/1.08;
-    object-position: center 37%;
-    border-top-left-radius: 105px;
-  }
-  .hero-portrait .portrait-signature {
-    width: 120%;
-    left: -18%;
-    bottom: 54px;
-  }
-  .hero-portrait figcaption {
-    padding-top: 12px;
-  }
-  .intro-band {
-    padding-block: 32px;
-  }
   .section-space {
-    padding-block: 64px;
+    padding-block: 60px;
   }
   .section-intro {
     grid-template-columns: 1fr;
@@ -933,36 +874,21 @@ p {
   .section-label {
     margin-bottom: 14px;
   }
-  h2 {
-    font-size: 38px;
-  }
-  .practice-item h3 {
-    font-size: 25px;
-  }
-  .practice-list {
-    gap: 14px;
-  }
-  .practice-item-link {
-    min-height: 170px;
-    padding: 22px;
-  }
-  .practice-preview {
-    grid-column: 1 / -1;
-  }
-  .practice-item-arrow {
-    display: none;
-  }
   .about-grid {
     grid-template-columns: 1fr;
     gap: 28px;
   }
-  .about-logo {
-    display: none;
+  .about-portrait {
+    width: min(100%, 420px);
+  }
+  .about-portrait img {
+    border-top-left-radius: 105px;
   }
   .about-heading h2 {
     max-width: 17ch;
   }
   .about-copy {
+    grid-column: 1;
     padding-top: 0;
   }
   .about-copy > .draft-note {
@@ -1089,9 +1015,6 @@ p {
   }
   .hero h1 {
     font-size: 46px;
-  }
-  .hero-portrait {
-    width: 94%;
   }
   .footer-bottom {
     font-size: 13px;

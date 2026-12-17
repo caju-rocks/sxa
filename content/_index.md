@@ -1,7 +1,9 @@
 ---
 title: Sofia Ximenes Advocacia
 hero:
-  title: "Escuta para entender. Clareza para decidir."
+  title_lines:
+    - "Escuta para entender."
+    - "Clareza para decidir."
   description: "Orientação jurídica com atenção à sua história e cuidado com o que vem a seguir."
 steps:
   - title: Uma conversa para entender

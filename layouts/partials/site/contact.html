@@ -1,6 +1,6 @@
 <section id="contato" class="contact section-space" aria-labelledby="contact-title">
   <div class="container contact-grid">
-    <div class="contact-copy"><p class="section-label">Contato</p><h2 id="contact-title">Toda orientação<br>começa com<br>uma conversa.</h2><p>Conte, em poucas palavras, o que você precisa. Vamos entender como podemos ajudar.</p><div class="contact-details"><a href="mailto:{{ site.Params.contact.email }}">{{ site.Params.contact.email }}</a><span>{{ site.Params.contact.address }}</span></div></div>
+    <div class="contact-copy"><p class="section-label">Contato</p><h2 id="contact-title">Toda orientação<br>começa com<br>uma conversa.</h2><p>Conte, em poucas palavras, o que você precisa. Vamos entender como podemos ajudar.</p><div class="contact-details"><a href="mailto:{{ site.Params.contact.email }}">{{ site.Params.contact.email }}</a>{{ with site.Params.contact.phone }}{{ $phoneLink := replaceRE `[^0-9+]` `` . }}<a href="tel:{{ $phoneLink }}">{{ . }}</a>{{ end }}<span>{{ site.Params.contact.address }}</span></div></div>
     <form class="contact-form" name="contact" method="POST" action="{{ "mensagem-enviada/" | relURL }}" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="contact">
       <p hidden><label>Não preencha este campo <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
@@ -8,7 +8,7 @@
       <div class="form-field"><label for="assunto">Assunto</label><select id="assunto" name="assunto" required><option value="">Selecione uma área de interesse</option><option value="direito-das-familias">Direito das Famílias</option><option value="sucessoes">Direito das Sucessões</option><option value="direito-do-consumidor">Direito do Consumidor</option><option value="contratos">Direito Contratual</option><option value="direito-imobiliario">Direito Imobiliário</option><option value="outro">Outro assunto</option></select></div>
       <div class="form-field"><label for="mensagem">Como podemos ajudar?</label><textarea id="mensagem" name="mensagem" rows="4" required maxlength="5000" placeholder="Descreva brevemente a sua situação."></textarea></div>
       <p class="form-note">Usaremos seus dados para responder a esta mensagem. O primeiro contato não substitui uma consulta jurídica.</p>
-      <button class="button button-primary" type="submit">Enviar mensagem {{ partial "site/arrow.html" . }}</button>
+      <button class="button button-primary" type="submit">Enviar mensagem</button>
     </form>
   </div>
 </section>

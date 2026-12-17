@@ -14,7 +14,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="{{ .Permalink }}">
 <meta property="og:site_name" content="{{ site.Title }}">
-{{ with site.GetPage "/about-me" }}{{ with .Resources.GetMatch "images/about-me.jpg" }}
+{{ with site.GetPage "/about-me" }}{{ with .Resources.GetMatch "images/about-me.jpeg" }}
 {{ $image := .Fill "1200x630 Center webp q85" }}
 <meta property="og:image" content="{{ $image.Permalink }}">
 <meta property="og:image:width" content="1200">

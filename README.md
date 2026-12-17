@@ -33,7 +33,7 @@ Netlify publishes `public/` and detects the native contact form at build time. V
 | `hugo.yaml` | Site title, description, email, location, Instagram |
 | `content/_index.md` | Homepage headline, introduction, and atendimento steps |
 | `content/about-me/_index.md` | Biography and office introduction |
-| `content/about-me/images/about-me.jpg` | Portrait, automatically resized by Hugo |
+| `content/about-me/images/about-me.jpeg` | Portrait, automatically resized by Hugo |
 | `content/servicos/_index.md` | Practice-area section title and introduction |
 | `content/servicos/*.md` | Individual practice-area page, summary, and editorial content |
 | `content/mensagem-enviada.md` | Contact submission confirmation |
