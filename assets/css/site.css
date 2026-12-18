@@ -180,9 +180,19 @@ p {
 .nav-contact {
   display: flex;
   align-items: center;
-  gap: 18px;
   margin-left: 12px;
-  color: var(--copper-dark);
+  min-height: 55px;
+  padding: 14px 24px;
+  border-radius: 3px;
+  background: var(--copper);
+  color: var(--white);
+  font-weight: 600;
+  line-height: 1.4;
+  transition: background-color 0.18s;
+}
+.site-nav > .nav-contact:hover {
+  background: var(--copper-dark);
+  color: var(--white);
 }
 .menu-toggle {
   display: none;
@@ -246,9 +256,6 @@ p {
 }
 .button-primary:hover {
   background: var(--copper-dark);
-}
-.hero .button {
-  margin-top: 34px;
 }
 .hero-secondary {
   display: flex;
@@ -725,7 +732,6 @@ p {
   }
   .nav-contact {
     margin-left: 0;
-    gap: 12px;
   }
   .brand {
     width: 195px;
@@ -798,6 +804,10 @@ p {
   .site-nav > a {
     padding: 10px 0;
   }
+  .site-nav > .nav-contact {
+    justify-content: center;
+    padding: 14px 20px;
+  }
   .section-space {
     padding-block: 60px;
   }
@@ -855,10 +865,6 @@ p {
   .hero-description {
     font-size: 19px;
     margin-top: 22px;
-  }
-  .hero .button {
-    margin-top: 26px;
-    width: 100%;
   }
   .hero-secondary {
     margin-top: 20px;
